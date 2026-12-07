@@ -1,0 +1,20 @@
+{
+  "name": "model_index",
+  "package": "model-index",
+  "version": "1.0.0",
+  "title": "مكتبة model_index — مكتبة modelindex للغة APL للغة APL",
+  "description": "مكتبة modelindex للغة APL. كلمات عربية للغة APL تلف حزمة modelindex.",
+  "entry": "model_index_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "model-index"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "model_index"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-model_index"
+}
