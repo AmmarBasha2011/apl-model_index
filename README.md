@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة model_index للغة APL
 
 مكتبة modelindex للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `modelindex`.
